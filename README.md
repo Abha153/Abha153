@@ -29,7 +29,7 @@ I'm a Computer Science student at CGIT Bilaspur who learns by building. I like t
   </tr>
   <tr>
     <td><b>Before college</b></td>
-    <td>Class topper in 12th (PCM); highest marks in Mathematics (98)</td>
+    <td>Class topper in 12th (PCM); highest marks in Mathematics (99)</td>
   </tr>
 </table>
 
