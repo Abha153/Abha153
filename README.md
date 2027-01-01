@@ -119,7 +119,7 @@ Individual projects only. Each role below is based on the repository's commit hi
 ## Connect
 
 <p align="center">
-  <a href="https://github.com/Abha153"><img src="assets/icons/github.svg" width="22" alt="" /> GitHub</a> &nbsp;·&nbsp;
+  <a href="https://abha153.github.io/portfolio2/"><img src="assets/icons/github.svg" width="22" alt="" /> GitHub</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/abha-tiwari-74571a381/"><img src="assets/icons/linkedin.svg" width="22" alt="" /> LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://abha153.github.io/my_portfolio"><img src="assets/icons/globe.svg" width="22" alt="" /> Portfolio</a> &nbsp;·&nbsp;
   <a href="https://leetcode.com/u/abha15/"><img src="assets/icons/leetcode.svg" width="22" alt="" /> LeetCode</a> &nbsp;·&nbsp;
